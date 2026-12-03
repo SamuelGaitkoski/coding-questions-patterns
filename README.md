@@ -41,9 +41,12 @@ coding-questions-patterns/
 │   └── ...               ← same pattern folders, mirrored per source
 └── HackerRank/
     ├── BinarySearch/
+    ├── HashMap/
     ├── Math/
     ├── Matrix/
+    ├── SlidingWindow/
     ├── Sorting/
+    ├── Stack/
     ├── Strings/
     └── TwoPointers/
 ```
@@ -113,6 +116,26 @@ coding-questions-patterns/
 | [Absolute Permutation](https://www.hackerrank.com/challenges/absolute-permutation/problem) | HackerRank | Math | Medium | [HackerRank/Math/AbsolutePermutation/](HackerRank/Math/AbsolutePermutation/) |
 | [Almost Sorted](https://www.hackerrank.com/challenges/almost-sorted/problem) | HackerRank | Sorting | Medium | [HackerRank/Sorting/AlmostSorted/](HackerRank/Sorting/AlmostSorted/) |
 | [Bigger is Greater](https://www.hackerrank.com/challenges/bigger-is-greater/problem) | HackerRank | Two Pointers | Medium | [HackerRank/TwoPointers/BiggerIsGreater/](HackerRank/TwoPointers/BiggerIsGreater/) |
+| [Beautiful Triplets](https://www.hackerrank.com/challenges/beautiful-triplets/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/BeautifulTriplets/](HackerRank/HashMap/BeautifulTriplets/) |
+| [Between Two Sets](https://www.hackerrank.com/challenges/between-two-sets/problem) | HackerRank | Math | Easy | [HackerRank/Math/BetweenTwoSets/](HackerRank/Math/BetweenTwoSets/) |
+| [Chocolate Feast](https://www.hackerrank.com/challenges/chocolate-feast/problem) | HackerRank | Math | Easy | [HackerRank/Math/ChocolateFeast/](HackerRank/Math/ChocolateFeast/) |
+| [Circular Array Rotation](https://www.hackerrank.com/challenges/circular-array-rotation/problem) | HackerRank | Math | Easy | [HackerRank/Math/CircularArrayRotation/](HackerRank/Math/CircularArrayRotation/) |
+| [Cut the Sticks](https://www.hackerrank.com/challenges/cut-the-sticks/problem) | HackerRank | Sorting | Easy | [HackerRank/Sorting/CutTheSticks/](HackerRank/Sorting/CutTheSticks/) |
+| [Divisible Sum Pairs](https://www.hackerrank.com/challenges/divisible-sum-pairs/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/DivisibleSumPairs/](HackerRank/HashMap/DivisibleSumPairs/) |
+| [Electronics Shop](https://www.hackerrank.com/challenges/electronics-shop/problem) | HackerRank | Two Pointers | Easy | [HackerRank/TwoPointers/ElectronicsShop/](HackerRank/TwoPointers/ElectronicsShop/) |
+| [Halloween Sale](https://www.hackerrank.com/challenges/halloween-sale/problem) | HackerRank | Math | Easy | [HackerRank/Math/HalloweenSale/](HackerRank/Math/HalloweenSale/) |
+| [Manasa and Stones](https://www.hackerrank.com/challenges/manasa-and-stones/problem) | HackerRank | Math | Easy | [HackerRank/Math/ManasaAndStones/](HackerRank/Math/ManasaAndStones/) |
+| [Minimum Distances](https://www.hackerrank.com/challenges/minimum-distances/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/MinimumDistances/](HackerRank/HashMap/MinimumDistances/) |
+| [Picking Numbers](https://www.hackerrank.com/challenges/picking-numbers/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/PickingNumbers/](HackerRank/HashMap/PickingNumbers/) |
+| [Repeated String](https://www.hackerrank.com/challenges/repeated-string/problem) | HackerRank | Math | Easy | [HackerRank/Math/RepeatedString/](HackerRank/Math/RepeatedString/) |
+| [Sales by Match](https://www.hackerrank.com/challenges/sock-merchant/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/SalesByMatch/](HackerRank/HashMap/SalesByMatch/) |
+| [Save the Prisoner!](https://www.hackerrank.com/challenges/save-the-prisoner/problem) | HackerRank | Math | Easy | [HackerRank/Math/SaveThePrisoner/](HackerRank/Math/SaveThePrisoner/) |
+| [Sequence Equation](https://www.hackerrank.com/challenges/permutation-equation/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/SequenceEquation/](HackerRank/HashMap/SequenceEquation/) |
+| [Sherlock and Squares](https://www.hackerrank.com/challenges/sherlock-and-squares/problem) | HackerRank | Math | Easy | [HackerRank/Math/SherlockAndSquares/](HackerRank/Math/SherlockAndSquares/) |
+| [Strange Counter](https://www.hackerrank.com/challenges/strange-code/problem) | HackerRank | Math | Easy | [HackerRank/Math/StrangeCounter/](HackerRank/Math/StrangeCounter/) |
+| [Subarray Division](https://www.hackerrank.com/challenges/the-birthday-bar/problem) | HackerRank | Sliding Window | Easy | [HackerRank/SlidingWindow/SubarrayDivision/](HackerRank/SlidingWindow/SubarrayDivision/) |
+| [Super Reduced String](https://www.hackerrank.com/challenges/reduced-string/problem) | HackerRank | Stack | Easy | [HackerRank/Stack/SuperReducedString/](HackerRank/Stack/SuperReducedString/) |
+| [Utopian Tree](https://www.hackerrank.com/challenges/utopian-tree/problem) | HackerRank | Math | Easy | [HackerRank/Math/UtopianTree/](HackerRank/Math/UtopianTree/) |
 | [Climbing the Leaderboard](https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem) | HackerRank | Binary Search | Medium | [HackerRank/BinarySearch/ClimbingTheLeaderboard/](HackerRank/BinarySearch/ClimbingTheLeaderboard/) |
 | [Encryption](https://www.hackerrank.com/challenges/encryption/problem) | HackerRank | Strings | Medium | [HackerRank/Strings/Encryption/](HackerRank/Strings/Encryption/) |
 | [Extra Long Factorials](https://www.hackerrank.com/challenges/extra-long-factorials/problem) | HackerRank | Math | Medium | [HackerRank/Math/ExtraLongFactorials/](HackerRank/Math/ExtraLongFactorials/) |
