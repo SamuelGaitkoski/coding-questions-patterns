@@ -41,9 +41,13 @@ coding-questions-patterns/
 │   └── ...               ← same pattern folders, mirrored per source
 └── HackerRank/
     ├── BinarySearch/
+    ├── BitManipulation/
+    ├── DynamicProgramming/
+    ├── Greedy/
     ├── HashMap/
     ├── Math/
     ├── Matrix/
+    ├── RangeQuery/
     ├── SlidingWindow/
     ├── Sorting/
     ├── Stack/
@@ -67,6 +71,9 @@ coding-questions-patterns/
 | Matrix         | 2-D grid scanning — sliding blocks, row/column walks, determinants.     |
 | Sorting        | Order the data first, then a single linear pass solves it.             |
 | Dynamic Programming | Build answers from overlapping subproblems (or a combinatorial shortcut). |
+| Greedy         | Make the locally forced/best choice and prove it never needs undoing.   |
+| Bit Manipulation | Pack booleans into machine words — OR/AND/popcount 64 at a time.      |
+| Range Query    | Precompute so range questions (min, sum) answer without rescanning.     |
 
 ## Progress
 
@@ -136,6 +143,26 @@ coding-questions-patterns/
 | [Subarray Division](https://www.hackerrank.com/challenges/the-birthday-bar/problem) | HackerRank | Sliding Window | Easy | [HackerRank/SlidingWindow/SubarrayDivision/](HackerRank/SlidingWindow/SubarrayDivision/) |
 | [Super Reduced String](https://www.hackerrank.com/challenges/reduced-string/problem) | HackerRank | Stack | Easy | [HackerRank/Stack/SuperReducedString/](HackerRank/Stack/SuperReducedString/) |
 | [Utopian Tree](https://www.hackerrank.com/challenges/utopian-tree/problem) | HackerRank | Math | Easy | [HackerRank/Math/UtopianTree/](HackerRank/Math/UtopianTree/) |
+| [ACM ICPC Team](https://www.hackerrank.com/challenges/acm-icpc-team/problem) | HackerRank | Bit Manipulation | Easy | [HackerRank/BitManipulation/AcmIcpcTeam/](HackerRank/BitManipulation/AcmIcpcTeam/) |
+| [Append and Delete](https://www.hackerrank.com/challenges/append-and-delete/problem) | HackerRank | Strings | Easy | [HackerRank/Strings/AppendAndDelete/](HackerRank/Strings/AppendAndDelete/) |
+| [Beautiful Days at the Movies](https://www.hackerrank.com/challenges/beautiful-days-at-the-movies/problem) | HackerRank | Math | Easy | [HackerRank/Math/BeautifulDaysAtTheMovies/](HackerRank/Math/BeautifulDaysAtTheMovies/) |
+| [Big Sorting](https://www.hackerrank.com/challenges/big-sorting/problem) | HackerRank | Sorting | Easy | [HackerRank/Sorting/BigSorting/](HackerRank/Sorting/BigSorting/) |
+| [Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles/problem) | HackerRank | Sorting | Easy | [HackerRank/Sorting/BirthdayCakeCandles/](HackerRank/Sorting/BirthdayCakeCandles/) |
+| [Day of the Programmer](https://www.hackerrank.com/challenges/day-of-the-programmer/problem) | HackerRank | Math | Easy | [HackerRank/Math/DayOfTheProgrammer/](HackerRank/Math/DayOfTheProgrammer/) |
+| [Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference/problem) | HackerRank | Matrix | Easy | [HackerRank/Matrix/DiagonalDifference/](HackerRank/Matrix/DiagonalDifference/) |
+| [Drawing Book](https://www.hackerrank.com/challenges/drawing-book/problem) | HackerRank | Math | Easy | [HackerRank/Math/DrawingBook/](HackerRank/Math/DrawingBook/) |
+| [Equalize the Array](https://www.hackerrank.com/challenges/equality-in-a-array/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/EqualizeTheArray/](HackerRank/HashMap/EqualizeTheArray/) |
+| [Fair Rations](https://www.hackerrank.com/challenges/fair-rations/problem) | HackerRank | Greedy | Easy | [HackerRank/Greedy/FairRations/](HackerRank/Greedy/FairRations/) |
+| [Flatland Space Stations](https://www.hackerrank.com/challenges/flatland-space-stations/problem) | HackerRank | Sorting | Easy | [HackerRank/Sorting/FlatlandSpaceStations/](HackerRank/Sorting/FlatlandSpaceStations/) |
+| [Happy Ladybugs](https://www.hackerrank.com/challenges/happy-ladybugs/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/HappyLadybugs/](HackerRank/HashMap/HappyLadybugs/) |
+| [Intro to Tutorial Challenges](https://www.hackerrank.com/challenges/tutorial-intro/problem) | HackerRank | Binary Search | Easy | [HackerRank/BinarySearch/IntroToTutorialChallenges/](HackerRank/BinarySearch/IntroToTutorialChallenges/) |
+| [Jumping on the Clouds](https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem) | HackerRank | Dynamic Programming | Easy | [HackerRank/DynamicProgramming/JumpingOnTheClouds/](HackerRank/DynamicProgramming/JumpingOnTheClouds/) |
+| [Lisa's Workbook](https://www.hackerrank.com/challenges/lisa-workbook/problem) | HackerRank | Math | Easy | [HackerRank/Math/LisasWorkbook/](HackerRank/Math/LisasWorkbook/) |
+| [Migratory Birds](https://www.hackerrank.com/challenges/migratory-birds/problem) | HackerRank | HashMap | Easy | [HackerRank/HashMap/MigratoryBirds/](HackerRank/HashMap/MigratoryBirds/) |
+| [Mini-Max Sum](https://www.hackerrank.com/challenges/mini-max-sum/problem) | HackerRank | Math | Easy | [HackerRank/Math/MiniMaxSum/](HackerRank/Math/MiniMaxSum/) |
+| [Modified Kaprekar Numbers](https://www.hackerrank.com/challenges/kaprekar-numbers/problem) | HackerRank | Math | Easy | [HackerRank/Math/ModifiedKaprekarNumbers/](HackerRank/Math/ModifiedKaprekarNumbers/) |
+| [Number Line Jumps](https://www.hackerrank.com/challenges/kangaroo/problem) | HackerRank | Math | Easy | [HackerRank/Math/NumberLineJumps/](HackerRank/Math/NumberLineJumps/) |
+| [Service Lane](https://www.hackerrank.com/challenges/service-lane/problem) | HackerRank | Range Query | Easy | [HackerRank/RangeQuery/ServiceLane/](HackerRank/RangeQuery/ServiceLane/) |
 | [Climbing the Leaderboard](https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem) | HackerRank | Binary Search | Medium | [HackerRank/BinarySearch/ClimbingTheLeaderboard/](HackerRank/BinarySearch/ClimbingTheLeaderboard/) |
 | [Encryption](https://www.hackerrank.com/challenges/encryption/problem) | HackerRank | Strings | Medium | [HackerRank/Strings/Encryption/](HackerRank/Strings/Encryption/) |
 | [Extra Long Factorials](https://www.hackerrank.com/challenges/extra-long-factorials/problem) | HackerRank | Math | Medium | [HackerRank/Math/ExtraLongFactorials/](HackerRank/Math/ExtraLongFactorials/) |
