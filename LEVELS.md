@@ -101,7 +101,28 @@ _None yet._
 
 ### 🟢 Easy
 
-_None yet._
+| Problem | Pattern | Path |
+| ------- | ------- | ---- |
+| Beautiful Triplets | HashMap | [HackerRank/HashMap/BeautifulTriplets/](HackerRank/HashMap/BeautifulTriplets/) |
+| Between Two Sets | Math | [HackerRank/Math/BetweenTwoSets/](HackerRank/Math/BetweenTwoSets/) |
+| Chocolate Feast | Math | [HackerRank/Math/ChocolateFeast/](HackerRank/Math/ChocolateFeast/) |
+| Circular Array Rotation | Math | [HackerRank/Math/CircularArrayRotation/](HackerRank/Math/CircularArrayRotation/) |
+| Cut the Sticks | Sorting | [HackerRank/Sorting/CutTheSticks/](HackerRank/Sorting/CutTheSticks/) |
+| Divisible Sum Pairs | HashMap | [HackerRank/HashMap/DivisibleSumPairs/](HackerRank/HashMap/DivisibleSumPairs/) |
+| Electronics Shop | Two Pointers | [HackerRank/TwoPointers/ElectronicsShop/](HackerRank/TwoPointers/ElectronicsShop/) |
+| Halloween Sale | Math | [HackerRank/Math/HalloweenSale/](HackerRank/Math/HalloweenSale/) |
+| Manasa and Stones | Math | [HackerRank/Math/ManasaAndStones/](HackerRank/Math/ManasaAndStones/) |
+| Minimum Distances | HashMap | [HackerRank/HashMap/MinimumDistances/](HackerRank/HashMap/MinimumDistances/) |
+| Picking Numbers | HashMap | [HackerRank/HashMap/PickingNumbers/](HackerRank/HashMap/PickingNumbers/) |
+| Repeated String | Math | [HackerRank/Math/RepeatedString/](HackerRank/Math/RepeatedString/) |
+| Sales by Match | HashMap | [HackerRank/HashMap/SalesByMatch/](HackerRank/HashMap/SalesByMatch/) |
+| Save the Prisoner! | Math | [HackerRank/Math/SaveThePrisoner/](HackerRank/Math/SaveThePrisoner/) |
+| Sequence Equation | HashMap | [HackerRank/HashMap/SequenceEquation/](HackerRank/HashMap/SequenceEquation/) |
+| Sherlock and Squares | Math | [HackerRank/Math/SherlockAndSquares/](HackerRank/Math/SherlockAndSquares/) |
+| Strange Counter | Math | [HackerRank/Math/StrangeCounter/](HackerRank/Math/StrangeCounter/) |
+| Subarray Division | Sliding Window | [HackerRank/SlidingWindow/SubarrayDivision/](HackerRank/SlidingWindow/SubarrayDivision/) |
+| Super Reduced String | Stack | [HackerRank/Stack/SuperReducedString/](HackerRank/Stack/SuperReducedString/) |
+| Utopian Tree | Math | [HackerRank/Math/UtopianTree/](HackerRank/Math/UtopianTree/) |
 
 ### 🟡 Medium
 
