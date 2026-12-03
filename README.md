@@ -48,6 +48,7 @@ coding-questions-patterns/
     ├── Math/
     ├── Matrix/
     ├── RangeQuery/
+    ├── Simulation/
     ├── SlidingWindow/
     ├── Sorting/
     ├── Stack/
@@ -73,6 +74,7 @@ coding-questions-patterns/
 | Dynamic Programming | Build answers from overlapping subproblems (or a combinatorial shortcut). |
 | Greedy         | Make the locally forced/best choice and prove it never needs undoing.   |
 | Bit Manipulation | Pack booleans into machine words — OR/AND/popcount 64 at a time.      |
+| Simulation     | Model the process exactly as described — state carried step by step.   |
 | Range Query    | Precompute so range questions (min, sum) answer without rescanning.     |
 
 ## Progress
@@ -163,6 +165,28 @@ coding-questions-patterns/
 | [Modified Kaprekar Numbers](https://www.hackerrank.com/challenges/kaprekar-numbers/problem) | HackerRank | Math | Easy | [HackerRank/Math/ModifiedKaprekarNumbers/](HackerRank/Math/ModifiedKaprekarNumbers/) |
 | [Number Line Jumps](https://www.hackerrank.com/challenges/kangaroo/problem) | HackerRank | Math | Easy | [HackerRank/Math/NumberLineJumps/](HackerRank/Math/NumberLineJumps/) |
 | [Service Lane](https://www.hackerrank.com/challenges/service-lane/problem) | HackerRank | Range Query | Easy | [HackerRank/RangeQuery/ServiceLane/](HackerRank/RangeQuery/ServiceLane/) |
+| [A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum/problem) | HackerRank | Math | Easy | [HackerRank/Math/AVeryBigSum/](HackerRank/Math/AVeryBigSum/) |
+| [Angry Professor](https://www.hackerrank.com/challenges/angry-professor/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/AngryProfessor/](HackerRank/Simulation/AngryProfessor/) |
+| [Apple and Orange](https://www.hackerrank.com/challenges/apple-and-orange/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/AppleAndOrange/](HackerRank/Simulation/AppleAndOrange/) |
+| [Bill Division](https://www.hackerrank.com/challenges/bon-appetit/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/BillDivision/](HackerRank/Simulation/BillDivision/) |
+| [Breaking the Records](https://www.hackerrank.com/challenges/breaking-best-and-worst-records/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/BreakingTheRecords/](HackerRank/Simulation/BreakingTheRecords/) |
+| [Cats and a Mouse](https://www.hackerrank.com/challenges/cats-and-a-mouse/problem) | HackerRank | Math | Easy | [HackerRank/Math/CatsAndAMouse/](HackerRank/Math/CatsAndAMouse/) |
+| [Cavity Map](https://www.hackerrank.com/challenges/cavity-map/problem) | HackerRank | Matrix | Easy | [HackerRank/Matrix/CavityMap/](HackerRank/Matrix/CavityMap/) |
+| [Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/CompareTheTriplets/](HackerRank/Simulation/CompareTheTriplets/) |
+| [Counting Valleys](https://www.hackerrank.com/challenges/counting-valleys/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/CountingValleys/](HackerRank/Simulation/CountingValleys/) |
+| [Designer PDF Viewer](https://www.hackerrank.com/challenges/designer-pdf-viewer/problem) | HackerRank | Strings | Easy | [HackerRank/Strings/DesignerPdfViewer/](HackerRank/Strings/DesignerPdfViewer/) |
+| [Find Digits](https://www.hackerrank.com/challenges/find-digits/problem) | HackerRank | Math | Easy | [HackerRank/Math/FindDigits/](HackerRank/Math/FindDigits/) |
+| [Grading Students](https://www.hackerrank.com/challenges/grading/problem) | HackerRank | Math | Easy | [HackerRank/Math/GradingStudents/](HackerRank/Math/GradingStudents/) |
+| [Jumping on the Clouds: Revisited](https://www.hackerrank.com/challenges/jumping-on-the-clouds-revisited/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/JumpingOnTheCloudsRevisited/](HackerRank/Simulation/JumpingOnTheCloudsRevisited/) |
+| [Library Fine](https://www.hackerrank.com/challenges/library-fine/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/LibraryFine/](HackerRank/Simulation/LibraryFine/) |
+| [Plus Minus](https://www.hackerrank.com/challenges/plus-minus/problem) | HackerRank | Math | Easy | [HackerRank/Math/PlusMinus/](HackerRank/Math/PlusMinus/) |
+| [Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum/problem) | HackerRank | Math | Easy | [HackerRank/Math/SimpleArraySum/](HackerRank/Math/SimpleArraySum/) |
+| [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem) | HackerRank | Math | Easy | [HackerRank/Math/SolveMeFirst/](HackerRank/Math/SolveMeFirst/) |
+| [Staircase](https://www.hackerrank.com/challenges/staircase/problem) | HackerRank | Strings | Easy | [HackerRank/Strings/Staircase/](HackerRank/Strings/Staircase/) |
+| [Taum and B'day](https://www.hackerrank.com/challenges/taum-and-bday/problem) | HackerRank | Math | Easy | [HackerRank/Math/TaumAndBday/](HackerRank/Math/TaumAndBday/) |
+| [The Hurdle Race](https://www.hackerrank.com/challenges/the-hurdle-race/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/TheHurdleRace/](HackerRank/Simulation/TheHurdleRace/) |
+| [Time Conversion](https://www.hackerrank.com/challenges/time-conversion/problem) | HackerRank | Strings | Easy | [HackerRank/Strings/TimeConversion/](HackerRank/Strings/TimeConversion/) |
+| [Viral Advertising](https://www.hackerrank.com/challenges/strange-advertising/problem) | HackerRank | Simulation | Easy | [HackerRank/Simulation/ViralAdvertising/](HackerRank/Simulation/ViralAdvertising/) |
 | [Climbing the Leaderboard](https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem) | HackerRank | Binary Search | Medium | [HackerRank/BinarySearch/ClimbingTheLeaderboard/](HackerRank/BinarySearch/ClimbingTheLeaderboard/) |
 | [Encryption](https://www.hackerrank.com/challenges/encryption/problem) | HackerRank | Strings | Medium | [HackerRank/Strings/Encryption/](HackerRank/Strings/Encryption/) |
 | [Extra Long Factorials](https://www.hackerrank.com/challenges/extra-long-factorials/problem) | HackerRank | Math | Medium | [HackerRank/Math/ExtraLongFactorials/](HackerRank/Math/ExtraLongFactorials/) |
