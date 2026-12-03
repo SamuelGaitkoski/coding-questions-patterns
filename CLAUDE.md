@@ -10,6 +10,7 @@ folders** so they never mix:
 
 - `LeetCode/` — LeetCode problems.
 - `Coderbyte/` — Coderbyte challenges.
+- `HackerRank/` — HackerRank challenges.
 
 Inside **each** source folder the layout is identical and organized **by
 pattern** (see below). The same pattern name may appear under both sources
@@ -52,7 +53,7 @@ pattern** (see below). The same pattern name may appear under both sources
     └── README.md              # filled out from /TEMPLATE.md
   ```
 - The root namespace is `CodingPatterns.<Source>.<Pattern>.<ProblemName>`, where
-  `<Source>` is `LeetCode` or `Coderbyte` (e.g.
+  `<Source>` is `LeetCode`, `Coderbyte` or `HackerRank` (e.g.
   `CodingPatterns.Coderbyte.Strings.FirstReverse`).
 - Multiple approaches to a problem live as **separate methods** on `Solution`
   (e.g. brute force vs. optimal), each with a short comment stating the approach
@@ -67,7 +68,8 @@ pattern** (see below). The same pattern name may appear under both sources
 3. Write `Solution` with one method per approach; add a `Program.cs` harness that
    runs the examples plus any edge cases and prints PASS/FAIL. Put the problem
    statement in a short `//` comment block at the top of the solution `.cs`
-   (`// Coderbyte — <Name>` / `// LeetCode #<n> — <Name>`), with the full
+   (`// Coderbyte — <Name>` / `// LeetCode #<n> — <Name>` /
+   `// HackerRank — <Name>`), with the full
    description in `README.md`.
 4. Verify with `dotnet run` from the problem folder — it must print all-passed.
 5. Update the root `README.md` (structure diagram, patterns table if new
