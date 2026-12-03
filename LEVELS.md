@@ -103,21 +103,41 @@ _None yet._
 
 | Problem | Pattern | Path |
 | ------- | ------- | ---- |
+| ACM ICPC Team | Bit Manipulation | [HackerRank/BitManipulation/AcmIcpcTeam/](HackerRank/BitManipulation/AcmIcpcTeam/) |
+| Append and Delete | Strings | [HackerRank/Strings/AppendAndDelete/](HackerRank/Strings/AppendAndDelete/) |
+| Beautiful Days at the Movies | Math | [HackerRank/Math/BeautifulDaysAtTheMovies/](HackerRank/Math/BeautifulDaysAtTheMovies/) |
 | Beautiful Triplets | HashMap | [HackerRank/HashMap/BeautifulTriplets/](HackerRank/HashMap/BeautifulTriplets/) |
 | Between Two Sets | Math | [HackerRank/Math/BetweenTwoSets/](HackerRank/Math/BetweenTwoSets/) |
+| Big Sorting | Sorting | [HackerRank/Sorting/BigSorting/](HackerRank/Sorting/BigSorting/) |
+| Birthday Cake Candles | Sorting | [HackerRank/Sorting/BirthdayCakeCandles/](HackerRank/Sorting/BirthdayCakeCandles/) |
 | Chocolate Feast | Math | [HackerRank/Math/ChocolateFeast/](HackerRank/Math/ChocolateFeast/) |
 | Circular Array Rotation | Math | [HackerRank/Math/CircularArrayRotation/](HackerRank/Math/CircularArrayRotation/) |
 | Cut the Sticks | Sorting | [HackerRank/Sorting/CutTheSticks/](HackerRank/Sorting/CutTheSticks/) |
+| Day of the Programmer | Math | [HackerRank/Math/DayOfTheProgrammer/](HackerRank/Math/DayOfTheProgrammer/) |
+| Diagonal Difference | Matrix | [HackerRank/Matrix/DiagonalDifference/](HackerRank/Matrix/DiagonalDifference/) |
 | Divisible Sum Pairs | HashMap | [HackerRank/HashMap/DivisibleSumPairs/](HackerRank/HashMap/DivisibleSumPairs/) |
+| Drawing Book | Math | [HackerRank/Math/DrawingBook/](HackerRank/Math/DrawingBook/) |
 | Electronics Shop | Two Pointers | [HackerRank/TwoPointers/ElectronicsShop/](HackerRank/TwoPointers/ElectronicsShop/) |
+| Equalize the Array | HashMap | [HackerRank/HashMap/EqualizeTheArray/](HackerRank/HashMap/EqualizeTheArray/) |
+| Fair Rations | Greedy | [HackerRank/Greedy/FairRations/](HackerRank/Greedy/FairRations/) |
+| Flatland Space Stations | Sorting | [HackerRank/Sorting/FlatlandSpaceStations/](HackerRank/Sorting/FlatlandSpaceStations/) |
 | Halloween Sale | Math | [HackerRank/Math/HalloweenSale/](HackerRank/Math/HalloweenSale/) |
+| Happy Ladybugs | HashMap | [HackerRank/HashMap/HappyLadybugs/](HackerRank/HashMap/HappyLadybugs/) |
+| Intro to Tutorial Challenges | Binary Search | [HackerRank/BinarySearch/IntroToTutorialChallenges/](HackerRank/BinarySearch/IntroToTutorialChallenges/) |
+| Jumping on the Clouds | Dynamic Programming | [HackerRank/DynamicProgramming/JumpingOnTheClouds/](HackerRank/DynamicProgramming/JumpingOnTheClouds/) |
+| Lisa's Workbook | Math | [HackerRank/Math/LisasWorkbook/](HackerRank/Math/LisasWorkbook/) |
 | Manasa and Stones | Math | [HackerRank/Math/ManasaAndStones/](HackerRank/Math/ManasaAndStones/) |
+| Migratory Birds | HashMap | [HackerRank/HashMap/MigratoryBirds/](HackerRank/HashMap/MigratoryBirds/) |
+| Mini-Max Sum | Math | [HackerRank/Math/MiniMaxSum/](HackerRank/Math/MiniMaxSum/) |
 | Minimum Distances | HashMap | [HackerRank/HashMap/MinimumDistances/](HackerRank/HashMap/MinimumDistances/) |
+| Modified Kaprekar Numbers | Math | [HackerRank/Math/ModifiedKaprekarNumbers/](HackerRank/Math/ModifiedKaprekarNumbers/) |
+| Number Line Jumps | Math | [HackerRank/Math/NumberLineJumps/](HackerRank/Math/NumberLineJumps/) |
 | Picking Numbers | HashMap | [HackerRank/HashMap/PickingNumbers/](HackerRank/HashMap/PickingNumbers/) |
 | Repeated String | Math | [HackerRank/Math/RepeatedString/](HackerRank/Math/RepeatedString/) |
 | Sales by Match | HashMap | [HackerRank/HashMap/SalesByMatch/](HackerRank/HashMap/SalesByMatch/) |
 | Save the Prisoner! | Math | [HackerRank/Math/SaveThePrisoner/](HackerRank/Math/SaveThePrisoner/) |
 | Sequence Equation | HashMap | [HackerRank/HashMap/SequenceEquation/](HackerRank/HashMap/SequenceEquation/) |
+| Service Lane | Range Query | [HackerRank/RangeQuery/ServiceLane/](HackerRank/RangeQuery/ServiceLane/) |
 | Sherlock and Squares | Math | [HackerRank/Math/SherlockAndSquares/](HackerRank/Math/SherlockAndSquares/) |
 | Strange Counter | Math | [HackerRank/Math/StrangeCounter/](HackerRank/Math/StrangeCounter/) |
 | Subarray Division | Sliding Window | [HackerRank/SlidingWindow/SubarrayDivision/](HackerRank/SlidingWindow/SubarrayDivision/) |
