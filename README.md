@@ -1,6 +1,6 @@
 # Coding Questions Patterns 🧩
 
-A personal practice repository for mastering data structures and algorithms in **C#**, organized **by pattern** rather than by problem number. Solutions come from multiple platforms (**LeetCode**, **Coderbyte**), each kept in its own top-level folder so the sources never mix.
+A personal practice repository for mastering data structures and algorithms in **C#**, organized **by pattern** rather than by problem number. Solutions come from multiple platforms (**LeetCode**, **Coderbyte**, **HackerRank**), each kept in its own top-level folder so the sources never mix.
 
 > Looking for problems by difficulty instead of by pattern? See [`LEVELS.md`](LEVELS.md).
 
@@ -35,10 +35,17 @@ coding-questions-patterns/
 │   │   └── PalindromeNumber/
 │   └── Strings/
 │       └── LongestCommonPrefix/
-└── Coderbyte/
-    ├── Strings/
+├── Coderbyte/
+│   ├── Strings/
+│   ├── Math/
+│   └── ...               ← same pattern folders, mirrored per source
+└── HackerRank/
+    ├── BinarySearch/
     ├── Math/
-    └── ...               ← same pattern folders, mirrored per source
+    ├── Matrix/
+    ├── Sorting/
+    ├── Strings/
+    └── TwoPointers/
 ```
 
 ## Patterns
@@ -102,6 +109,22 @@ coding-questions-patterns/
 | Chessboard Traveling | Coderbyte | Dynamic Programming | Hard | [Coderbyte/DynamicProgramming/ChessboardTraveling/](Coderbyte/DynamicProgramming/ChessboardTraveling/) |
 | Kaprekar's Constant | Coderbyte | Math | Hard | [Coderbyte/Math/KaprekarsConstant/](Coderbyte/Math/KaprekarsConstant/) |
 | Matrix Determinant | Coderbyte | Matrix | Hard | [Coderbyte/Matrix/MatrixDeterminant/](Coderbyte/Matrix/MatrixDeterminant/) |
+| [3D Surface Area](https://www.hackerrank.com/challenges/3d-surface-area/problem) | HackerRank | Matrix | Medium | [HackerRank/Matrix/ThreeDSurfaceArea/](HackerRank/Matrix/ThreeDSurfaceArea/) |
+| [Absolute Permutation](https://www.hackerrank.com/challenges/absolute-permutation/problem) | HackerRank | Math | Medium | [HackerRank/Math/AbsolutePermutation/](HackerRank/Math/AbsolutePermutation/) |
+| [Almost Sorted](https://www.hackerrank.com/challenges/almost-sorted/problem) | HackerRank | Sorting | Medium | [HackerRank/Sorting/AlmostSorted/](HackerRank/Sorting/AlmostSorted/) |
+| [Bigger is Greater](https://www.hackerrank.com/challenges/bigger-is-greater/problem) | HackerRank | Two Pointers | Medium | [HackerRank/TwoPointers/BiggerIsGreater/](HackerRank/TwoPointers/BiggerIsGreater/) |
+| [Climbing the Leaderboard](https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem) | HackerRank | Binary Search | Medium | [HackerRank/BinarySearch/ClimbingTheLeaderboard/](HackerRank/BinarySearch/ClimbingTheLeaderboard/) |
+| [Encryption](https://www.hackerrank.com/challenges/encryption/problem) | HackerRank | Strings | Medium | [HackerRank/Strings/Encryption/](HackerRank/Strings/Encryption/) |
+| [Extra Long Factorials](https://www.hackerrank.com/challenges/extra-long-factorials/problem) | HackerRank | Math | Medium | [HackerRank/Math/ExtraLongFactorials/](HackerRank/Math/ExtraLongFactorials/) |
+| [Forming a Magic Square](https://www.hackerrank.com/challenges/magic-square-forming/problem) | HackerRank | Matrix | Medium | [HackerRank/Matrix/FormingAMagicSquare/](HackerRank/Matrix/FormingAMagicSquare/) |
+| [Larry's Array](https://www.hackerrank.com/challenges/larrys-array/problem) | HackerRank | Math | Medium | [HackerRank/Math/LarrysArray/](HackerRank/Math/LarrysArray/) |
+| [Non-Divisible Subset](https://www.hackerrank.com/challenges/non-divisible-subset/problem) | HackerRank | Math | Medium | [HackerRank/Math/NonDivisibleSubset/](HackerRank/Math/NonDivisibleSubset/) |
+| [Organizing Containers of Balls](https://www.hackerrank.com/challenges/organizing-containers-of-balls/problem) | HackerRank | Sorting | Medium | [HackerRank/Sorting/OrganizingContainersOfBalls/](HackerRank/Sorting/OrganizingContainersOfBalls/) |
+| [Queen's Attack II](https://www.hackerrank.com/challenges/queens-attack-2/problem) | HackerRank | Matrix | Medium | [HackerRank/Matrix/QueensAttackII/](HackerRank/Matrix/QueensAttackII/) |
+| [The Bomberman Game](https://www.hackerrank.com/challenges/bomber-man/problem) | HackerRank | Matrix | Medium | [HackerRank/Matrix/TheBombermanGame/](HackerRank/Matrix/TheBombermanGame/) |
+| [The Grid Search](https://www.hackerrank.com/challenges/the-grid-search/problem) | HackerRank | Matrix | Medium | [HackerRank/Matrix/TheGridSearch/](HackerRank/Matrix/TheGridSearch/) |
+| [The Time in Words](https://www.hackerrank.com/challenges/the-time-in-words/problem) | HackerRank | Strings | Medium | [HackerRank/Strings/TheTimeInWords/](HackerRank/Strings/TheTimeInWords/) |
+| [Matrix Layer Rotation](https://www.hackerrank.com/challenges/matrix-rotation-algo/problem) | HackerRank | Matrix | Hard | [HackerRank/Matrix/MatrixLayerRotation/](HackerRank/Matrix/MatrixLayerRotation/) |
 
 ## Running a solution
 
