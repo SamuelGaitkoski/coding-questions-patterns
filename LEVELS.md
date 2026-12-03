@@ -96,35 +96,50 @@ _None yet._
 > Imported from [helder-dev/HackerRank](https://github.com/helder-dev/HackerRank) and
 > [NemrudDemir/HackerRank](https://github.com/NemrudDemir/HackerRank) (the two overlap,
 > so each problem appears once), re-categorized by pattern and re-solved with a
-> basic approach first and an optimized one second. Difficulty follows HackerRank's
+> basic approach first and an optimized one second (warm-ups with only one sensible
+> solution keep a single, well-explained method). Difficulty follows HackerRank's
 > own labels.
 
 ### 🟢 Easy
 
 | Problem | Pattern | Path |
 | ------- | ------- | ---- |
+| A Very Big Sum | Math | [HackerRank/Math/AVeryBigSum/](HackerRank/Math/AVeryBigSum/) |
 | ACM ICPC Team | Bit Manipulation | [HackerRank/BitManipulation/AcmIcpcTeam/](HackerRank/BitManipulation/AcmIcpcTeam/) |
+| Angry Professor | Simulation | [HackerRank/Simulation/AngryProfessor/](HackerRank/Simulation/AngryProfessor/) |
 | Append and Delete | Strings | [HackerRank/Strings/AppendAndDelete/](HackerRank/Strings/AppendAndDelete/) |
+| Apple and Orange | Simulation | [HackerRank/Simulation/AppleAndOrange/](HackerRank/Simulation/AppleAndOrange/) |
 | Beautiful Days at the Movies | Math | [HackerRank/Math/BeautifulDaysAtTheMovies/](HackerRank/Math/BeautifulDaysAtTheMovies/) |
 | Beautiful Triplets | HashMap | [HackerRank/HashMap/BeautifulTriplets/](HackerRank/HashMap/BeautifulTriplets/) |
 | Between Two Sets | Math | [HackerRank/Math/BetweenTwoSets/](HackerRank/Math/BetweenTwoSets/) |
 | Big Sorting | Sorting | [HackerRank/Sorting/BigSorting/](HackerRank/Sorting/BigSorting/) |
+| Bill Division | Simulation | [HackerRank/Simulation/BillDivision/](HackerRank/Simulation/BillDivision/) |
 | Birthday Cake Candles | Sorting | [HackerRank/Sorting/BirthdayCakeCandles/](HackerRank/Sorting/BirthdayCakeCandles/) |
+| Breaking the Records | Simulation | [HackerRank/Simulation/BreakingTheRecords/](HackerRank/Simulation/BreakingTheRecords/) |
+| Cats and a Mouse | Math | [HackerRank/Math/CatsAndAMouse/](HackerRank/Math/CatsAndAMouse/) |
+| Cavity Map | Matrix | [HackerRank/Matrix/CavityMap/](HackerRank/Matrix/CavityMap/) |
 | Chocolate Feast | Math | [HackerRank/Math/ChocolateFeast/](HackerRank/Math/ChocolateFeast/) |
 | Circular Array Rotation | Math | [HackerRank/Math/CircularArrayRotation/](HackerRank/Math/CircularArrayRotation/) |
+| Compare the Triplets | Simulation | [HackerRank/Simulation/CompareTheTriplets/](HackerRank/Simulation/CompareTheTriplets/) |
+| Counting Valleys | Simulation | [HackerRank/Simulation/CountingValleys/](HackerRank/Simulation/CountingValleys/) |
 | Cut the Sticks | Sorting | [HackerRank/Sorting/CutTheSticks/](HackerRank/Sorting/CutTheSticks/) |
 | Day of the Programmer | Math | [HackerRank/Math/DayOfTheProgrammer/](HackerRank/Math/DayOfTheProgrammer/) |
+| Designer PDF Viewer | Strings | [HackerRank/Strings/DesignerPdfViewer/](HackerRank/Strings/DesignerPdfViewer/) |
 | Diagonal Difference | Matrix | [HackerRank/Matrix/DiagonalDifference/](HackerRank/Matrix/DiagonalDifference/) |
 | Divisible Sum Pairs | HashMap | [HackerRank/HashMap/DivisibleSumPairs/](HackerRank/HashMap/DivisibleSumPairs/) |
 | Drawing Book | Math | [HackerRank/Math/DrawingBook/](HackerRank/Math/DrawingBook/) |
 | Electronics Shop | Two Pointers | [HackerRank/TwoPointers/ElectronicsShop/](HackerRank/TwoPointers/ElectronicsShop/) |
 | Equalize the Array | HashMap | [HackerRank/HashMap/EqualizeTheArray/](HackerRank/HashMap/EqualizeTheArray/) |
 | Fair Rations | Greedy | [HackerRank/Greedy/FairRations/](HackerRank/Greedy/FairRations/) |
+| Find Digits | Math | [HackerRank/Math/FindDigits/](HackerRank/Math/FindDigits/) |
 | Flatland Space Stations | Sorting | [HackerRank/Sorting/FlatlandSpaceStations/](HackerRank/Sorting/FlatlandSpaceStations/) |
+| Grading Students | Math | [HackerRank/Math/GradingStudents/](HackerRank/Math/GradingStudents/) |
 | Halloween Sale | Math | [HackerRank/Math/HalloweenSale/](HackerRank/Math/HalloweenSale/) |
 | Happy Ladybugs | HashMap | [HackerRank/HashMap/HappyLadybugs/](HackerRank/HashMap/HappyLadybugs/) |
 | Intro to Tutorial Challenges | Binary Search | [HackerRank/BinarySearch/IntroToTutorialChallenges/](HackerRank/BinarySearch/IntroToTutorialChallenges/) |
 | Jumping on the Clouds | Dynamic Programming | [HackerRank/DynamicProgramming/JumpingOnTheClouds/](HackerRank/DynamicProgramming/JumpingOnTheClouds/) |
+| Jumping on the Clouds: Revisited | Simulation | [HackerRank/Simulation/JumpingOnTheCloudsRevisited/](HackerRank/Simulation/JumpingOnTheCloudsRevisited/) |
+| Library Fine | Simulation | [HackerRank/Simulation/LibraryFine/](HackerRank/Simulation/LibraryFine/) |
 | Lisa's Workbook | Math | [HackerRank/Math/LisasWorkbook/](HackerRank/Math/LisasWorkbook/) |
 | Manasa and Stones | Math | [HackerRank/Math/ManasaAndStones/](HackerRank/Math/ManasaAndStones/) |
 | Migratory Birds | HashMap | [HackerRank/HashMap/MigratoryBirds/](HackerRank/HashMap/MigratoryBirds/) |
@@ -133,16 +148,24 @@ _None yet._
 | Modified Kaprekar Numbers | Math | [HackerRank/Math/ModifiedKaprekarNumbers/](HackerRank/Math/ModifiedKaprekarNumbers/) |
 | Number Line Jumps | Math | [HackerRank/Math/NumberLineJumps/](HackerRank/Math/NumberLineJumps/) |
 | Picking Numbers | HashMap | [HackerRank/HashMap/PickingNumbers/](HackerRank/HashMap/PickingNumbers/) |
+| Plus Minus | Math | [HackerRank/Math/PlusMinus/](HackerRank/Math/PlusMinus/) |
 | Repeated String | Math | [HackerRank/Math/RepeatedString/](HackerRank/Math/RepeatedString/) |
 | Sales by Match | HashMap | [HackerRank/HashMap/SalesByMatch/](HackerRank/HashMap/SalesByMatch/) |
 | Save the Prisoner! | Math | [HackerRank/Math/SaveThePrisoner/](HackerRank/Math/SaveThePrisoner/) |
 | Sequence Equation | HashMap | [HackerRank/HashMap/SequenceEquation/](HackerRank/HashMap/SequenceEquation/) |
 | Service Lane | Range Query | [HackerRank/RangeQuery/ServiceLane/](HackerRank/RangeQuery/ServiceLane/) |
 | Sherlock and Squares | Math | [HackerRank/Math/SherlockAndSquares/](HackerRank/Math/SherlockAndSquares/) |
+| Simple Array Sum | Math | [HackerRank/Math/SimpleArraySum/](HackerRank/Math/SimpleArraySum/) |
+| Solve Me First | Math | [HackerRank/Math/SolveMeFirst/](HackerRank/Math/SolveMeFirst/) |
+| Staircase | Strings | [HackerRank/Strings/Staircase/](HackerRank/Strings/Staircase/) |
 | Strange Counter | Math | [HackerRank/Math/StrangeCounter/](HackerRank/Math/StrangeCounter/) |
 | Subarray Division | Sliding Window | [HackerRank/SlidingWindow/SubarrayDivision/](HackerRank/SlidingWindow/SubarrayDivision/) |
 | Super Reduced String | Stack | [HackerRank/Stack/SuperReducedString/](HackerRank/Stack/SuperReducedString/) |
+| Taum and B'day | Math | [HackerRank/Math/TaumAndBday/](HackerRank/Math/TaumAndBday/) |
+| The Hurdle Race | Simulation | [HackerRank/Simulation/TheHurdleRace/](HackerRank/Simulation/TheHurdleRace/) |
+| Time Conversion | Strings | [HackerRank/Strings/TimeConversion/](HackerRank/Strings/TimeConversion/) |
 | Utopian Tree | Math | [HackerRank/Math/UtopianTree/](HackerRank/Math/UtopianTree/) |
+| Viral Advertising | Simulation | [HackerRank/Simulation/ViralAdvertising/](HackerRank/Simulation/ViralAdvertising/) |
 
 ### 🟡 Medium
 
