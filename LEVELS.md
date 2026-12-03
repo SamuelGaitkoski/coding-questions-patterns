@@ -3,8 +3,8 @@
 A difficulty-first index of every problem in this repo, complementary to the
 pattern-organized [`README.md`](README.md). Each source keeps its own
 Easy / Medium / Hard buckets. Difficulty follows the source platform: LeetCode's
-own labels for LeetCode, and Coderbyte's `1 Easy / 2 Medium / 3 Hard` grouping
-for Coderbyte.
+own labels for LeetCode, Coderbyte's `1 Easy / 2 Medium / 3 Hard` grouping
+for Coderbyte, and HackerRank's own labels for HackerRank.
 
 Every row links to the problem's self-contained folder (solution + write-up +
 runnable tests).
@@ -88,3 +88,43 @@ _None yet._
 | Chessboard Traveling | Dynamic Programming | [Coderbyte/DynamicProgramming/ChessboardTraveling/](Coderbyte/DynamicProgramming/ChessboardTraveling/) |
 | Kaprekar's Constant | Math | [Coderbyte/Math/KaprekarsConstant/](Coderbyte/Math/KaprekarsConstant/) |
 | Matrix Determinant | Matrix | [Coderbyte/Matrix/MatrixDeterminant/](Coderbyte/Matrix/MatrixDeterminant/) |
+
+---
+
+## HackerRank
+
+> Imported from [helder-dev/HackerRank](https://github.com/helder-dev/HackerRank) and
+> [NemrudDemir/HackerRank](https://github.com/NemrudDemir/HackerRank) (the two overlap,
+> so each problem appears once), re-categorized by pattern and re-solved with a
+> basic approach first and an optimized one second. Difficulty follows HackerRank's
+> own labels.
+
+### 🟢 Easy
+
+_None yet._
+
+### 🟡 Medium
+
+| Problem | Pattern | Path |
+| ------- | ------- | ---- |
+| 3D Surface Area | Matrix | [HackerRank/Matrix/ThreeDSurfaceArea/](HackerRank/Matrix/ThreeDSurfaceArea/) |
+| Absolute Permutation | Math | [HackerRank/Math/AbsolutePermutation/](HackerRank/Math/AbsolutePermutation/) |
+| Almost Sorted | Sorting | [HackerRank/Sorting/AlmostSorted/](HackerRank/Sorting/AlmostSorted/) |
+| Bigger is Greater | Two Pointers | [HackerRank/TwoPointers/BiggerIsGreater/](HackerRank/TwoPointers/BiggerIsGreater/) |
+| Climbing the Leaderboard | Binary Search | [HackerRank/BinarySearch/ClimbingTheLeaderboard/](HackerRank/BinarySearch/ClimbingTheLeaderboard/) |
+| Encryption | Strings | [HackerRank/Strings/Encryption/](HackerRank/Strings/Encryption/) |
+| Extra Long Factorials | Math | [HackerRank/Math/ExtraLongFactorials/](HackerRank/Math/ExtraLongFactorials/) |
+| Forming a Magic Square | Matrix | [HackerRank/Matrix/FormingAMagicSquare/](HackerRank/Matrix/FormingAMagicSquare/) |
+| Larry's Array | Math | [HackerRank/Math/LarrysArray/](HackerRank/Math/LarrysArray/) |
+| Non-Divisible Subset | Math | [HackerRank/Math/NonDivisibleSubset/](HackerRank/Math/NonDivisibleSubset/) |
+| Organizing Containers of Balls | Sorting | [HackerRank/Sorting/OrganizingContainersOfBalls/](HackerRank/Sorting/OrganizingContainersOfBalls/) |
+| Queen's Attack II | Matrix | [HackerRank/Matrix/QueensAttackII/](HackerRank/Matrix/QueensAttackII/) |
+| The Bomberman Game | Matrix | [HackerRank/Matrix/TheBombermanGame/](HackerRank/Matrix/TheBombermanGame/) |
+| The Grid Search | Matrix | [HackerRank/Matrix/TheGridSearch/](HackerRank/Matrix/TheGridSearch/) |
+| The Time in Words | Strings | [HackerRank/Strings/TheTimeInWords/](HackerRank/Strings/TheTimeInWords/) |
+
+### 🔴 Hard
+
+| Problem | Pattern | Path |
+| ------- | ------- | ---- |
+| Matrix Layer Rotation | Matrix | [HackerRank/Matrix/MatrixLayerRotation/](HackerRank/Matrix/MatrixLayerRotation/) |
